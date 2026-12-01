@@ -5,6 +5,7 @@ import { Counter } from './components/Counter.tsx';
 import type {Chai} from "./types.ts";
 import ChaiList from "./components/ChaiList.tsx";
 import OrderForm from './components/OrderForm.tsx';
+import { Card } from './components/Card.tsx';
 
 const menu:Chai[]=[
   {id:1,name:"masala",price:30},
@@ -32,7 +33,12 @@ function App() {
         }}
         />
       </div>
-        
+        <div>
+          <Card
+          title="chai aur chaiscript"
+          footer={<button>order now</button>}
+          />
+        </div>
     </>
   )
 }
